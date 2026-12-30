@@ -19,7 +19,7 @@ Je conçois et déploie des applications web métiers de bout en bout : modélis
 
 | Projet | Périmètre technique | Stack | Accès |
 | :--- | :--- | :--- | :--- |
-| **B&J IMMO** | Plateforme d'agence immobilière en production : catalogue vente/location avec filtres multi-critères, back-office d'administration, API REST et intégration WhatsApp | React.js, Laravel, MySQL | [Site en production ↗](https://beandjimmo.com) *(code privé)* |
+| **B&J IMMO** | Plateforme d'agence immobilière en production : catalogue vente/location avec filtres multi-critères, back-office d'administration, API REST et intégration WhatsApp | React.js, Laravel, MySQL | [Site en production ↗](https://beandjimmo.com) |
 | **StockOnda (ONDA)** | Application interne de gestion de stock IT conçue en stage pour digitaliser le suivi du matériel informatique (CRUD, traçabilité, API REST) | React.js, Laravel, Tailwind, MySQL | [Dépôt ↗](https://github.com/marouanex06/gestion_stock_ONDA) |
 | **LMS Platform** | Plateforme e-learning multi-rôles (Administrateur, Formateur, Étudiant) avec gestion des permissions, inscriptions et tableaux de bord analytiques | React.js, Laravel, Vite, MySQL | [Dépôt ↗](https://github.com/marouanex06/lms) |
 | **Cars** | Application web responsive de location de véhicules avec catalogue, gestion tarifaire, réservations et logique serveur PHP | HTML5, CSS3, JavaScript, PHP | [Dépôt ↗](https://github.com/marouanex06/cars) · [Démo ↗](https://cars-roan-gamma.vercel.app) |
